@@ -58,4 +58,4 @@ Separating the original plastic face from the sensor pad takes some patience to 
 1. Heat the original clickwheel slightly to soften the factory adhesive.
 2. Apply a few drops of isopropyl alcohol around the edges to further weaken the glue.
 3. Carefully use a thin blade (like a razor) to split the plastic wheel from the sensor pad. Be very careful not to cut into the FPC (flexible printed circuit).
-4. Once separated and cleaned, align your new clickwheel onto the pad. I use B6000 glue for a strong, permanent hold, but thin double sided 3M tape also works.
+4. Once separated and cleaned, align your new clickwheel onto the pad. I use B6000 glue, but thin double sided 3M tape also works.
